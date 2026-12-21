@@ -1,0 +1,19 @@
+channel,stay_date,room_code,occupancy,meal_plan,cancellation,min_nights,price,currency,tax_basis,available,captured_at,commission_pct
+direct,2027-07-14,DBLSV,2,BB,flexible,1,320.00,EUR,gross,yes,2027-06-01 09:00,0
+direct,2027-07-15,DBLSV,2,BB,flexible,1,340.00,EUR,gross,yes,2027-06-01 09:00,0
+direct,2027-07-16,DBLSV,2,BB,flexible,1,360.00,EUR,gross,yes,2027-06-01 09:00,0
+direct,2027-07-14,SUIT,2,BB,flexible,1,580.00,EUR,gross,yes,2027-06-01 09:00,0
+direct,2027-07-15,SUIT,2,BB,flexible,1,610.00,EUR,gross,yes,2027-06-01 09:00,0
+direct,2027-07-16,SUIT,2,BB,flexible,1,640.00,EUR,gross,yes,2027-06-01 09:00,0
+booking.com,2027-07-14,DBLSV,2,BB,flexible,1,320.00,EUR,gross,yes,2027-06-01 09:05,15
+booking.com,2027-07-15,DBLSV,2,BB,flexible,1,340.00,EUR,gross,yes,2027-06-01 09:05,15
+booking.com,2027-07-16,DBLSV,2,BB,flexible,1,360.00,EUR,gross,yes,2027-06-01 09:05,15
+booking.com,2027-07-14,SUIT,2,BB,flexible,1,580.00,EUR,gross,yes,2027-06-01 09:05,15
+booking.com,2027-07-15,SUIT,2,BB,flexible,1,610.00,EUR,gross,yes,2027-06-01 09:05,15
+booking.com,2027-07-16,SUIT,2,BB,flexible,1,640.00,EUR,gross,yes,2027-06-01 09:05,15
+expedia,2027-07-14,DBLSV,2,BB,flexible,1,320.00,EUR,gross,yes,2027-06-01 09:10,18
+expedia,2027-07-15,DBLSV,2,BB,flexible,1,340.00,EUR,gross,yes,2027-06-01 09:10,18
+expedia,2027-07-16,DBLSV,2,BB,flexible,1,360.00,EUR,gross,yes,2027-06-01 09:10,18
+expedia,2027-07-14,SUIT,2,BB,flexible,1,580.00,EUR,gross,yes,2027-06-01 09:10,18
+expedia,2027-07-15,SUIT,2,BB,flexible,1,610.00,EUR,gross,yes,2027-06-01 09:10,18
+expedia,2027-07-16,SUIT,2,BB,flexible,1,640.00,EUR,gross,yes,2027-06-01 09:10,18

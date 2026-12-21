@@ -1,0 +1,20 @@
+channel,stay_date,room_code,room_label,occupancy,meal_plan,cancellation,min_nights,price,currency,tax_basis,available,captured_at,commission_pct
+direct,2027-07-14,DBLSV,Double Sea View,2,BB,flexible,1,320.00,EUR,gross,yes,2027-06-01 09:00,0
+direct,2027-07-15,DBLSV,Double Sea View,2,BB,flexible,1,,EUR,gross,no,2027-06-01 09:00,0
+direct,2027-07-16,DBLSV,Double Sea View,2,BB,flexible,1,360.00,EUR,gross,yes,2027-06-01 09:00,0
+direct,2027-07-14,SUIT,Suite,2,BB,flexible,1,580.00,EUR,gross,yes,2027-06-01 09:00,0
+direct,2027-07-15,SUIT,Suite,2,BB,flexible,1,610.00,EUR,gross,yes,2027-06-01 09:00,0
+direct,2027-07-16,SUIT,Suite,2,BB,flexible,1,0.00,EUR,gross,yes,2027-06-01 09:00,0
+booking.com,2027-07-14,,Double Room with Sea View,2,BB,flexible,1,299.00,EUR,gross,yes,2027-06-01 09:05,15
+booking.com,2027-07-15,,Double Room with Sea View,2,BB,flexible,1,340.00,EUR,gross,yes,2027-06-01 09:05,15
+booking.com,2027-07-16,,Double Room with Sea View,2,BB,flexible,1,360.00,EUR,gross,yes,2027-06-01 09:05,15
+booking.com,2027-07-16,,Double Room with Sea View,2,BB,flexible,1,355.00,EUR,gross,yes,2027-06-01 09:05,15
+booking.com,2027-07-14,,Suite Room,2,BB,flexible,1,580.00,EUR,gross,yes,2027-06-01 09:05,15
+booking.com,2027-07-15,,Suite Room,2,BB,flexible,1,610.00,EUR,gross,yes,2027-06-01 09:05,15
+booking.com,2027-07-16,,Suite Room,2,BB,flexible,1,1610.00,EUR,gross,yes,2027-06-01 09:05,15
+expedia,2027-07-14,,Sea View Double,2,RO,flexible,1,299.00,EUR,gross,yes,2027-05-28 11:00,18
+expedia,2027-07-15,,Sea View Double,2,BB,flexible,1,340.00,EUR,gross,yes,2027-05-28 11:00,18
+expedia,2027-07-14,,Suite,2,BB,flexible,1,520.00,EUR,net,yes,2027-05-28 11:00,18
+expedia,2027-07-15,,Suite,2,BB,flexible,1,650.00,EUR,gross,yes,2027-05-28 11:00,25
+expedia,2027-07-16,,Suite,2,BB,flexible,1,700.00,EUR,gross,yes,2027-05-28 11:00,12
+hotelbeds,2027-07-14,,Deluxe Sea View Room,2,BB,flexible,1,310.00,EUR,gross,yes,2027-06-01 09:20,20

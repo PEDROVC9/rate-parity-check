@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rate-parity-check"
+version = "1.0.0"
+description = "Check what the OTAs charge for your rooms against what you charge, and only call it a breach when the offers are the same."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Pedro Jose Vargas Caro" }]
+keywords = ["hotel", "rate-parity", "ota", "revenue-management", "distribution", "csv"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business",
+    "Topic :: Utilities",
+]
+# No runtime dependencies on purpose. This is meant to run on the laptop in a
+# hotel back office, where "pip install pandas" is a conversation with head
+# office rather than a command.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+rate-parity-check = "paritycheck.cli:main"
+
+[project.urls]
+Source = "https://github.com/PEDROVC9/rate-parity-check"
+
+[tool.setuptools.packages.find]
+include = ["paritycheck*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
