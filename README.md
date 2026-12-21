@@ -1,5 +1,10 @@
 # rate-parity-check
 
+[![tests](https://github.com/PEDROVC9/rate-parity-check/actions/workflows/tests.yml/badge.svg)](https://github.com/PEDROVC9/rate-parity-check/actions/workflows/tests.yml)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776ab?logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![tests: 332](https://img.shields.io/badge/tests-332-success)](tests/)
+
 Compares what the OTAs charge for your rooms against what you charge, and
 **only calls it a breach when the two offers are actually the same thing**.
 
