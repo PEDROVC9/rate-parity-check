@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 600" width="920" height="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+  <rect width="920" height="600" rx="8" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="919" height="599" rx="8" fill="none" stroke="#30363d"/>
+  <circle cx="26" cy="24" r="6" fill="#ff5f57"/>
+  <circle cx="46" cy="24" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="24" r="6" fill="#28c840"/>
+  <line x1="0" y1="48" x2="920" y2="48" stroke="#30363d"/>
+
+  <g font-size="12.5" xml:space="preserve">
+    <text x="22" y="78"><tspan fill="#3fb950">$</tspan><tspan fill="#e6edf3"> rate-parity-check rates.csv --mapping rooms.csv</tspan></text>
+
+    <text x="22" y="112" fill="#e6edf3">Rate parity check - rates.csv</text>
+    <text x="22" y="132" fill="#8b949e">19 prices across 4 channels: booking.com, direct, expedia, hotelbeds</text>
+    <text x="22" y="152" fill="#8b949e">6 like-for-like comparisons, 3 offers not comparable</text>
+
+    <text x="22" y="190"><tspan fill="#ff7b72" font-weight="700">ERROR</tspan><tspan fill="#e6edf3"> undercut-by-channel - A channel is selling your room under your own price  (2)</tspan></text>
+    <text x="54" y="210" fill="#8b949e">booking.com / 2027-07-14 / DBLSV (row 8): booking.com sells this at 299.00</text>
+    <text x="54" y="228" fill="#8b949e">while your own site asks 320.00: 21.00 EUR cheaper, for the identical offer.</text>
+    <text x="54" y="246" fill="#8b949e">You pay commission to lose the direct booking.</text>
+
+    <text x="22" y="284"><tspan fill="#ff7b72" font-weight="700">ERROR</tspan><tspan fill="#e6edf3"> direct-closed-channel-open - Commission paid for nights you could have sold free  (1)</tspan></text>
+    <text x="54" y="304" fill="#8b949e">2027-07-15 / DBLSV (row 3): Your own site is closed for this night while</text>
+    <text x="54" y="322" fill="#8b949e">booking.com, expedia are selling it.</text>
+
+    <text x="22" y="360"><tspan fill="#d29922" font-weight="700">WARN </tspan><tspan fill="#e6edf3"> net-inversion - Channels that display more and pay you less  (1)</tspan></text>
+    <text x="54" y="380" fill="#8b949e">expedia / 2027-07-15 / SUIT: expedia shows 650.00 and leaves you 487.50;</text>
+    <text x="54" y="398" fill="#8b949e">booking.com shows 610.00 and leaves you 518.50. The dearer shelf is the</text>
+    <text x="54" y="416" fill="#8b949e">poorer sale, by 31.00 a night.</text>
+
+    <text x="22" y="454"><tspan fill="#58a6ff" font-weight="700">INFO </tspan><tspan fill="#e6edf3"> not-comparable - Different offers, so no verdict was given  (3)</tspan></text>
+    <text x="54" y="474" fill="#8b949e">expedia / 2027-07-14 / DBLSV: expedia at 299.00 is not the same offer as</text>
+    <text x="54" y="492" fill="#8b949e">your nearest own rate: board basis (RO vs BB). Not judged.</text>
+
+    <text x="22" y="528" fill="#e6edf3">4 errors, 7 warnings, 3 notes.</text>
+
+    <text x="22" y="562"><tspan fill="#3fb950">$</tspan><tspan fill="#e6edf3"> echo $?</tspan></text>
+    <text x="22" y="580" fill="#e6edf3">1</text>
+  </g>
+</svg>

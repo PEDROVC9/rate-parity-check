@@ -3,14 +3,17 @@
 Compares what the OTAs charge for your rooms against what you charge, and
 **only calls it a breach when the two offers are actually the same thing**.
 
-```
+```bash
 pip install -e .
 rate-parity-check rates.csv --mapping rooms.csv
 ```
 
 No runtime dependencies. It runs on the laptop in the back office.
 
----
+![Two channels both 21.00 under the hotel's price. Booking.com matches on all
+eight attributes and is reported as a breach. Expedia differs on board basis,
+room only against bed and breakfast, and is reported as not comparable rather
+than judged.](docs/comparability.svg)
 
 ## The problem this is really about
 
@@ -35,7 +38,12 @@ manager is supposed to act on.
 
 ## What it looks like
 
-A clean file:
+![Terminal output listing two errors, a warning and a note: an undercut by
+booking.com, commission paid on a night the hotel's own site was closed, a
+channel that displays more and pays less, and an offer left unjudged because
+the board basis differs. It exits with code 1.](docs/report.svg)
+
+A clean file says so in four lines:
 
 ```
 $ rate-parity-check examples/rates_clean.csv
@@ -46,42 +54,35 @@ Rate parity check - examples/rates_clean.csv
 Nothing to report. Every channel matches your own prices.
 ```
 
-A real one:
+Look at the last two blocks of the report above. Expedia also shows 299.00
+against the hotel's 320.00 — the same arithmetic as the real breach at the
+top — and is **not** called a breach, because it is room-only against bed and
+breakfast. That one line is the whole argument for this tool.
 
-```
-$ rate-parity-check examples/rates_messy.csv --mapping examples/room_mapping.csv
-19 prices across 4 channels: booking.com, direct, expedia, hotelbeds
-6 like-for-like comparisons, 3 offers not comparable
+## Where it sits
 
-ERROR undercut-by-channel - A channel is selling your room under your own price  (2)
-    booking.com / 2027-07-14 / DBLSV (row 8): booking.com sells this at 299.00
-    while your own site asks 320.00: 21.00 EUR cheaper, for the identical
-    offer. You pay commission to lose the direct booking.
+![The hotel's booking engine and its channel manager or rate shopper each
+produce a CSV export. Those, plus a room mapping file, go into
+rate-parity-check, which produces a readable report, JSON for a scheduled job,
+and an exit code.](docs/pipeline.svg)
 
-ERROR direct-closed-channel-open - Commission paid for nights you could have sold free  (1)
-    2027-07-15 / DBLSV (row 3): Your own site is closed for this night while
-    booking.com, expedia are selling it. Every booking that comes in pays
-    commission you did not have to pay.
+It reads an **export**, never the OTAs themselves. There is nothing to log
+in to, no rate limits, no credentials sitting in a config file, and nothing
+that breaks the week Booking.com redesigns a page. Your channel manager or
+your rate shopper already produces this file; so does the rate grid out of
+your own booking engine.
 
-ERROR mixed-tax-basis - Prices with and without tax in the same comparison  (1)
-    2027-07-14 / SUIT (row 5): This night holds prices with tax and prices
-    without it. Compared directly they differ by the tax rate, which looks
-    exactly like a parity breach and is not one.
+In practice that means one of two rhythms:
 
-WARN  net-inversion - Channels that display more and pay you less  (1)
-    expedia / 2027-07-15 / SUIT (row 18): expedia shows 650.00 and leaves you
-    487.50; booking.com shows 610.00 and leaves you 518.50. The dearer shelf
-    is the poorer sale, by 31.00 a night.
+- **Nightly**, against yesterday's export, with `--json` into whatever you
+  already use for alerts. Exit code `1` means findings, `2` means the export
+  never arrived — which is a different problem and deserves a different
+  alert.
+- **On demand**, before and after a rate change, when somebody has just
+  touched a season's pricing and wants to know what the channels did with it.
 
-INFO  not-comparable - Different offers, so no verdict was given  (3)
-    expedia / 2027-07-14 / DBLSV (row 15): expedia at 299.00 is not the same
-    offer as your nearest own rate: board basis (RO vs BB). Not judged.
-```
-
-Note the last two blocks. Expedia also shows 299.00 against the hotel's
-320.00 — the same arithmetic as the real breach above it — and is **not**
-called a breach, because it is room-only against bed and breakfast. That one
-line is the whole argument for this tool.
+The only thing needing upkeep is the room mapping, and that changes when your
+room types change, which is roughly never.
 
 ## The room mapping is not optional
 

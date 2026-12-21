@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="920" height="390" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="919" height="389" fill="none" stroke="#d8dee4"/>
+
+  <text x="460" y="36" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2328">Where it sits</text>
+
+  <!-- sources -->
+  <rect x="34" y="72" width="186" height="60" rx="6" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="127" y="97" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">Your booking engine</text>
+  <text x="127" y="116" text-anchor="middle" font-size="11.5" fill="#656d76">your own prices</text>
+
+  <rect x="34" y="150" width="186" height="60" rx="6" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="127" y="175" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">Channel manager</text>
+  <text x="127" y="194" text-anchor="middle" font-size="11.5" fill="#656d76">or rate shopper</text>
+
+  <rect x="34" y="228" width="186" height="60" rx="6" fill="#fff8c5" stroke="#d4a72c"/>
+  <text x="127" y="253" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">Room mapping</text>
+  <text x="127" y="272" text-anchor="middle" font-size="11.5" fill="#656d76">their names, your codes</text>
+
+  <path d="M220 102 L286 102 L286 170 M220 180 L296 180 M220 258 L286 258 L286 190 L296 190 M286 170 L296 170" stroke="#8c959f" stroke-width="1.5" fill="none"/>
+  <path d="M296 180 l-9 -5 v10 z" fill="#8c959f"/>
+
+  <!-- the tool -->
+  <rect x="300" y="126" width="238" height="108" rx="6" fill="#ddf4ff" stroke="#54aeff"/>
+  <text x="419" y="160" text-anchor="middle" font-size="14" font-weight="700" fill="#0969da">rate-parity-check</text>
+  <text x="419" y="184" text-anchor="middle" font-size="11.5" fill="#1f2328">21 checks, no dependencies</text>
+  <text x="419" y="204" text-anchor="middle" font-size="11.5" fill="#1f2328">runs on the back-office laptop</text>
+  <text x="419" y="222" text-anchor="middle" font-size="11.5" fill="#656d76">reads an export, never the OTA</text>
+
+  <path d="M538 180 L608 180" stroke="#8c959f" stroke-width="1.5" fill="none"/>
+  <path d="M618 180 l-9 -5 v10 z" fill="#8c959f"/>
+
+  <!-- outputs -->
+  <rect x="622" y="72" width="264" height="60" rx="6" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="754" y="97" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">A report somebody reads</text>
+  <text x="754" y="116" text-anchor="middle" font-size="11.5" fill="#656d76">grouped, capped, with the reason</text>
+
+  <rect x="622" y="150" width="264" height="60" rx="6" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="754" y="175" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">JSON for a nightly job</text>
+  <text x="754" y="194" text-anchor="middle" font-size="11.5" fill="#656d76">--json</text>
+
+  <rect x="622" y="228" width="264" height="60" rx="6" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="754" y="253" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">An exit code</text>
+  <text x="754" y="272" text-anchor="middle" font-size="11.5" fill="#656d76">0 fine · 1 findings · 2 no file</text>
+
+  <path d="M608 180 L608 102 L622 102 M608 180 L608 258 L622 258" stroke="#8c959f" stroke-width="1.5" fill="none"/>
+
+  <line x1="34" y1="318" x2="886" y2="318" stroke="#d8dee4"/>
+  <text x="460" y="348" text-anchor="middle" font-size="12.5" fill="#656d76">Exit code 2 is separate on purpose, so a scheduled run can tell "your prices are fine" from "the export never arrived".</text>
+</svg>

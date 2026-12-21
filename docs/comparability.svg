@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="920" height="560" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="919" height="559" fill="none" stroke="#d8dee4"/>
+
+  <text x="460" y="38" text-anchor="middle" font-size="19" font-weight="600" fill="#1f2328">Two channels, both 21.00 under your price. Only one is a breach.</text>
+
+  <!-- your rate -->
+  <rect x="285" y="62" width="350" height="68" rx="6" fill="#ddf4ff" stroke="#54aeff"/>
+  <text x="302" y="88" font-size="13" font-weight="600" fill="#0969da">YOUR OWN SITE</text>
+  <text x="618" y="88" text-anchor="end" font-size="19" font-weight="700" fill="#0969da">320.00 EUR</text>
+  <text x="302" y="113" font-size="12.5" fill="#1f2328">14 Jul 2027 · DBLSV · 2 guests · BB · flexible · 1 night · gross</text>
+
+  <path d="M460 130 L460 152 M230 152 L690 152 M230 152 L230 176 M690 152 L690 176" stroke="#8c959f" stroke-width="1.5" fill="none"/>
+  <path d="M230 182 l-5 -8 h10 z M690 182 l-5 -8 h10 z" fill="#8c959f"/>
+
+  <!-- booking.com -->
+  <rect x="60" y="186" width="340" height="104" rx="6" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="77" y="212" font-size="13" font-weight="600" fill="#1f2328">booking.com</text>
+  <text x="383" y="212" text-anchor="end" font-size="19" font-weight="700" fill="#1f2328">299.00 EUR</text>
+  <text x="77" y="241" font-size="12.5" fill="#1a7f37">14 Jul 2027 · DBLSV · 2 guests · BB</text>
+  <text x="77" y="261" font-size="12.5" fill="#1a7f37">flexible · 1 night · EUR · gross</text>
+  <text x="77" y="281" font-size="12" font-weight="600" fill="#1a7f37">All eight attributes match</text>
+
+  <!-- expedia -->
+  <rect x="520" y="186" width="340" height="104" rx="6" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="537" y="212" font-size="13" font-weight="600" fill="#1f2328">expedia</text>
+  <text x="843" y="212" text-anchor="end" font-size="19" font-weight="700" fill="#1f2328">299.00 EUR</text>
+  <text x="537" y="241" font-size="12.5" fill="#1a7f37">14 Jul 2027 · DBLSV · 2 guests · <tspan fill="#bc4c00" font-weight="700">RO</tspan></text>
+  <text x="537" y="261" font-size="12.5" fill="#1a7f37">flexible · 1 night · EUR · gross</text>
+  <text x="537" y="281" font-size="12" font-weight="600" fill="#bc4c00">Room only, not bed and breakfast</text>
+
+  <path d="M230 290 L230 326 M690 290 L690 326" stroke="#8c959f" stroke-width="1.5" fill="none"/>
+  <path d="M230 332 l-5 -8 h10 z M690 332 l-5 -8 h10 z" fill="#8c959f"/>
+
+  <!-- verdicts -->
+  <rect x="60" y="336" width="340" height="96" rx="6" fill="#ffebe9" stroke="#ff8182"/>
+  <text x="77" y="364" font-size="14" font-weight="700" fill="#cf222e">BREACH</text>
+  <text x="77" y="389" font-size="12.5" fill="#1f2328">The identical offer, 21.00 cheaper.</text>
+  <text x="77" y="411" font-size="12.5" fill="#1f2328">You pay commission to lose the direct booking.</text>
+
+  <rect x="520" y="336" width="340" height="96" rx="6" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="537" y="364" font-size="14" font-weight="700" fill="#656d76">NOT COMPARABLE</text>
+  <text x="537" y="389" font-size="12.5" fill="#1f2328">board basis (RO vs BB). Not judged.</text>
+  <text x="537" y="411" font-size="12.5" fill="#1f2328">A cheaper breakfastless room is not a breach.</text>
+
+  <!-- footer -->
+  <line x1="60" y1="466" x2="860" y2="466" stroke="#d8dee4"/>
+  <text x="460" y="494" text-anchor="middle" font-size="14" fill="#1f2328">Every tool finds the one on the left. The one on the right is why nobody reads the report.</text>
+  <text x="460" y="520" text-anchor="middle" font-size="12.5" fill="#656d76">Two prices are compared only when stay date, room, occupancy, board, cancellation, minimum stay, currency and tax basis all agree.</text>
+</svg>
